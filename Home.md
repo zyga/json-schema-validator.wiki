@@ -4,6 +4,6 @@ The [Json_schema_validator](https://pypi.org/project/json-schema-validator/) lib
 
 ### Contents:
 
-1. **Quickstart**
-2. **Testing your schema against a specification**
+1. **[Quickstart](https://github.com/zyga/json-schema-validator/wiki/Quickstart)**
+2. **[Testing your schema against a specification](https://github.com/zyga/json-schema-validator/wiki/Checking-a-Schema-against-a-Schema-specification)**
 
